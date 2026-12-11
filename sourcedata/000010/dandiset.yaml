@@ -1,0 +1,125 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.0/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0016634
+  name: premotor cortex
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Li, Nuo; Chen, Tsai-Wen; Guo, Zengcai V.; Gerfen, Charles R.; Svoboda, Karel
+  (2026) A motor cortex circuit for motor planning and movement (Version draft) [Data
+  set]. DANDI Archive. https://dandiarchive.org/dandiset/000010/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus
+    schemaKey: Affiliation
+  - identifier: https://ror.org/006w34k90
+    name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  email: linuo@janelia.hhmi.org
+  identifier: 0000-0002-6613-5018
+  includeInCitation: true
+  name: Li, Nuo
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus
+    schemaKey: Affiliation
+  - identifier: https://ror.org/006w34k90
+    name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0000-0001-6782-3819
+  includeInCitation: true
+  name: Chen, Tsai-Wen
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus
+    schemaKey: Affiliation
+  - identifier: https://ror.org/006w34k90
+    name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-4140-7961
+  includeInCitation: true
+  name: Guo, Zengcai V.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/04xeg9z08
+    name: National Institute of Mental Health
+    schemaKey: Affiliation
+  identifier: 0000-0001-9008-4882
+  includeInCitation: true
+  name: Gerfen, Charles R.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus
+    schemaKey: Affiliation
+  - identifier: https://ror.org/006w34k90
+    name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-6670-7362
+  includeInCitation: true
+  name: Svoboda, Karel
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: https://ror.org/006w34k90
+  includeInCitation: false
+  name: Howard Hughes Medical Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2020-03-19T15:44:00.241000+00:00'
+description: This dataset contains electrophysiological and calcium imaging data from
+  the mouse motor cortex during a delayed response task. The study identifies the
+  anterior lateral motor cortex (ALM) as a key node for motor planning. It includes
+  extracellular recordings from ALM and parts of the thalamus, alongside population
+  calcium imaging, to characterize neuronal activity during the planning and execution
+  of voluntary movements. The data explores how motor plans are maintained in a motor
+  cortex circuit and the role of thalamocortical loops in this process.
+ethicsApproval: []
+id: DANDI:000010/draft
+identifier: DANDI:000010
+keywords:
+- motor planning
+- anterior lateral motor cortex
+- ALM
+- optogenetics
+- extracellular recording
+- calcium imaging
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000010/versions/draft/assets/
+name: A motor cortex circuit for motor planning and movement
+protocol: []
+relatedResource:
+- identifier: doi:10.1038/nature14178
+  name: A motor cortex circuit for motor planning and movement
+  relation: dcite:IsDescribedBy
+  repository: Nature
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://www.nature.com/articles/nature14178
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.0
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000010/draft
+version: draft
+wasGeneratedBy: []
